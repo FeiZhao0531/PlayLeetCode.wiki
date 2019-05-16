@@ -21,7 +21,7 @@
 |[0215] | Kth-Largest-Element-in-an-Array | Medium | 1-Quick-Sort, 2-Priority-Queue|[0215-Solution-1]|
 |[0283] | Move-Zeros | Easy | |[0283-Solution]|
 |[0344] | Reverse-String | Easy | Two-pointers |[0344-Solution]|
-|[0438] | Find-All-Anagrams-in-a-String | Medium | Sliding-Window |[0438-Solution]|
+|[0438] | Find-All-Anagrams-in-a-String | Medium | Sliding-Window, Hash-table |[0438-Solution]|
 
 
 [0003]: https://leetcode.com/problems/longest-substring-without-repeating-characters/
