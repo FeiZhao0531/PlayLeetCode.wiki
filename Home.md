@@ -1,6 +1,6 @@
-Tips: 
-** Click the number to the Solutions
-** Click the Title to the Questions
+#Tips: 
+## Click the number to the Solutions
+## Click the Title to the Questions
 
 | # |  Title  |  Difficulty  |  Method  |
 |:-:|:-:|:-:|:-:|
