@@ -18,7 +18,7 @@
 |[0125] | Valid-Palindrome | Easy | Two-pointers |[0125-Solution]|
 |[0167] | Two-SumII-Input-array-is-sorted | Easy | Two-pointers, Binary-Search |[0167-Solution]|
 |[0209] | Minimum-Size-Subarray-Sum | Medium | Sliding-Window|[0209-Solution]|
-|[0215] | Kth-Largest-Element-in-an-Array | Medium | 1-Quick-Sort, 2-Priority-Queue|[0283-Solution-1]|
+|[0215] | Kth-Largest-Element-in-an-Array | Medium | 1-Quick-Sort, 2-Priority-Queue|[0215-Solution-1]|
 |[0283] | Move-Zeros | Easy | |[0283-Solution]|
 |[0344] | Reverse-String | Easy | Two-pointers |[0344-Solution]|
 |[0438] | Find-All-Anagrams-in-a-String | Medium | Sliding-Window |[0438-Solution]|
