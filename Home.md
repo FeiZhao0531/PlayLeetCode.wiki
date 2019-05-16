@@ -1,4 +1,4 @@
-| Serial-Number  |  Title  |  Difficulty  |  Method |
+| #(Click the number to the Solution)  |  Title  |  Difficulty  |  Method |
 |:-: | :-: | :-: | :-:|
 |[0003] | Longest-Substring-Without-Repeating-Characters | Medium | Two pointers|
 
