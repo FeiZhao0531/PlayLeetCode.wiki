@@ -41,7 +41,7 @@ LeetCode Training based on c++
 |[0350] | Intersection-of-Two-Arrays-II                     | Easy      | Hash map                      |[0350-Solution]|
 |[0438] | Find-All-Anagrams-in-a-String                     | Medium    | Sliding-Window, Hash set      |[0438-Solution]|
 |[0447] | Number-of-Boomerangs                              | Easy      | Hash map                      |[0447-Solution]|
-|[0451] | Sort-Characters-By-Frequency                      | Medium    | Hash map                      |[0451-Slution]|
+|[0451] | Sort-Characters-By-Frequency                      | Medium    | Hash map                      |[0451-Solution]|
 |[0454] | 4Sum-II                                           | Medium    | Hash map                      |[0454-Solution]|
 
 
